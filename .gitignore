@@ -1,0 +1,14 @@
+# data
+data/
+*.csv
+
+# notebook cache
+.ipynb_checkpoints/
+
+# python cache
+__pycache__/
+*.pyc
+
+# env
+.venv/
+env/
